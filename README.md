@@ -69,4 +69,6 @@ VSCO 2 Community Edition and the Sonic Pi sample pack, all released under
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 [CREDITS.md](CREDITS.md) traces every one to its source file and author.
 
-No licence has been chosen for the code yet.
+The code is under the [GNU General Public License v3.0](LICENSE): use it, change it
+and share it, but if you distribute a modified version, share its source under
+the same licence. The samples stay CC0, and music you make with Choppage is yours.
